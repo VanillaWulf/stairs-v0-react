@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#5C3520">
+  <title>Беркен - Производство мебели и лестниц</title>
+  <meta name="description" content="Беркен - производство мебели и лестниц на заказ. Двери, лестницы, мебель из натурального дерева высокого качества.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo">
+        <img src="images/logo.jpg" alt="Беркен" width="48" height="48">
+        <span>БЕРКЕН</span>
+      </a>
+      <nav class="header-nav" aria-label="Основная навигация">
+        <a href="index.html" class="active">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="furniture.html">Мебель на заказ</a>
+        <a href="portfolio.html">Примеры работ</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <a href="tel:+79001234567" class="header-phone">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +7 (900) 123-45-67
+      </a>
+      <button class="burger-btn" aria-label="Открыть меню" onclick="toggleMenu()">
+        <svg id="burger-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="furniture.html">Мебель на заказ</a>
+      <a href="portfolio.html">Примеры работ</a>
+      <a href="about.html">О нас</a>
+      <a href="contacts.html">Контакты</a>
+      <a href="tel:+79001234567" class="mobile-phone">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +7 (900) 123-45-67
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <img src="images/hero.jpg" alt="Деревянная лестница в интерьере" class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>Мебель и лестницы из натурального дерева</h1>
+        <p>Производим двери, лестницы и мебель на заказ. Качественные материалы, ручная работа, индивидуальный подход к каждому клиенту.</p>
+        <div class="hero-buttons">
+          <a href="catalog.html" class="btn btn-accent">Смотреть каталог</a>
+          <a href="#callback" class="btn btn-ghost-white">Заказать звонок</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Advantages -->
+    <section class="section-card">
+      <div class="container">
+        <h2 class="section-title">Наши преимущества</h2>
+        <p class="section-subtitle">Почему клиенты выбирают именно нас</p>
+        <div class="grid-3 mt-48">
+          <article class="advantage-card">
+            <div class="advantage-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z"/><path d="M7 16v6"/><path d="M13 19v3"/><path d="M16 10v.2A3 3 0 0 1 14.9 16H13l-1 6"/><path d="M19 10v.2A3 3 0 0 1 17.9 16H16l-2 12"/><path d="M16 10a3 3 0 0 0-6 0"/><path d="M22 10a3 3 0 0 0-6 0"/></svg>
+            </div>
+            <h3>Натуральное дерево</h3>
+            <p>Используем только качественный массив дуба, ясеня, сосны и берёзы</p>
+          </article>
+          <article class="advantage-card">
+            <div class="advantage-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/><path d="m8.5 6.5 2-2"/><path d="m17.5 15.5 2-2"/></svg>
+            </div>
+            <h3>Индивидуальные размеры</h3>
+            <p>Изготавливаем изделия по вашим размерам и эскизам</p>
+          </article>
+          <article class="advantage-card">
+            <div class="advantage-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>Гарантия 5 лет</h3>
+            <p>Даём расширенную гарантию на все наши изделия</p>
+          </article>
+          <article class="advantage-card">
+            <div class="advantage-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3>Точные сроки</h3>
+            <p>Соблюдаем сроки и фиксируем их в договоре</p>
+          </article>
+          <article class="advantage-card">
+            <div class="advantage-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Опытная команда</h3>
+            <p>Наши мастера работают с деревом более 10 лет</p>
+          </article>
+          <article class="advantage-card">
+            <div class="advantage-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <h3>Своё производство</h3>
+            <p>Полный цикл производства на собственной фабрике</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stages -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Этапы работы</h2>
+        <p class="section-subtitle">От заявки до готового изделия - прозрачный процесс</p>
+        <div class="grid-5 mt-48">
+          <article class="stage-card">
+            <span class="stage-number">01</span>
+            <h3>Заявка и замер</h3>
+            <p>Вы оставляете заявку, мы выезжаем на бесплатный замер и обсуждаем детали проекта.</p>
+          </article>
+          <article class="stage-card">
+            <span class="stage-number">02</span>
+            <h3>Проектирование</h3>
+            <p>Разрабатываем проект с 3D-визуализацией, согласовываем материалы и цвет.</p>
+          </article>
+          <article class="stage-card">
+            <span class="stage-number">03</span>
+            <h3>Договор и оплата</h3>
+            <p>Подписываем договор с фиксированной ценой и сроками. Предоплата 50%.</p>
+          </article>
+          <article class="stage-card">
+            <span class="stage-number">04</span>
+            <h3>Производство</h3>
+            <p>Изготавливаем изделие на нашей фабрике, контроль качества на каждом этапе.</p>
+          </article>
+          <article class="stage-card">
+            <span class="stage-number">05</span>
+            <h3>Монтаж и сдача</h3>
+            <p>Профессиональный монтаж, приёмка работы, оплата остатка. Гарантия 5 лет.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Products -->
+    <section class="section-card">
+      <div class="container">
+        <h2 class="section-title">Популярные товары</h2>
+        <p class="section-subtitle">Самые востребованные модели дверей</p>
+        <div class="grid-4 mt-48">
+          <article class="product-card">
+            <div class="product-card-img"><img src="images/door-1.jpg" alt="Дверь Классик"></div>
+            <div class="product-card-body">
+              <h3>Дверь Классик</h3>
+              <span class="price">18 500 &#8381;</span>
+              <a href="product.html?id=1" class="btn btn-primary btn-sm">Подробнее</a>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-card-img"><img src="images/door-2.jpg" alt="Дверь Модерн со стеклом"></div>
+            <div class="product-card-body">
+              <h3>Дверь Модерн со стеклом</h3>
+              <span class="price">24 900 &#8381;</span>
+              <a href="product.html?id=2" class="btn btn-primary btn-sm">Подробнее</a>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-card-img"><img src="images/door-3.jpg" alt="Дверь Премиум глухая"></div>
+            <div class="product-card-body">
+              <h3>Дверь Премиум глухая</h3>
+              <span class="price">32 000 &#8381;</span>
+              <a href="product.html?id=3" class="btn btn-primary btn-sm">Подробнее</a>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-card-img"><img src="images/door-4.jpg" alt="Дверь Скандинавия"></div>
+            <div class="product-card-body">
+              <h3>Дверь Скандинавия</h3>
+              <span class="price">27 500 &#8381;</span>
+              <a href="product.html?id=4" class="btn btn-primary btn-sm">Подробнее</a>
+            </div>
+          </article>
+        </div>
+        <div class="flex-center mt-40">
+          <a href="catalog.html" class="btn btn-outline">Смотреть весь каталог</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Callback -->
+    <section class="callback-section" id="callback">
+      <div class="container">
+        <h2 class="section-title-white">Заказать звонок</h2>
+        <p class="section-subtitle-white">Оставьте ваши данные и мы перезвоним в течение 15 минут</p>
+        <form class="callback-form" id="callback-form" onsubmit="return handleCallback(event)">
+          <div class="input-wrapper">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <input type="text" name="name" placeholder="Ваше имя" required>
+          </div>
+          <div class="input-wrapper">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+          </div>
+          <button type="submit" class="btn btn-accent">Заказать звонок</button>
+        </form>
+        <div class="form-success" id="callback-success" style="display:none">
+          <p>Спасибо за заявку!</p>
+          <p>Мы свяжемся с вами в ближайшее время.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span>БЕРКЕН</span>
+        <p>Производство мебели и лестниц</p>
+      </div>
+      <div class="footer-contacts">
+        <a href="tel:+79001234567">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +7 (900) 123-45-67
+        </a>
+        <a href="mailto:info@berken.ru">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          info@berken.ru
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <span>&copy; 2026 Беркен. Все права защищены.</span>
+        <a href="privacy.html">Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      var menu = document.getElementById('mobile-menu');
+      var burgerIcon = document.getElementById('burger-icon');
+      var closeIcon = document.getElementById('close-icon');
+      menu.classList.toggle('open');
+      var isOpen = menu.classList.contains('open');
+      burgerIcon.style.display = isOpen ? 'none' : 'block';
+      closeIcon.style.display = isOpen ? 'block' : 'none';
+    }
+
+    function handleCallback(e) {
+      e.preventDefault();
+      document.getElementById('callback-form').style.display = 'none';
+      document.getElementById('callback-success').style.display = 'block';
+      return false;
+    }
+  </script>
+</body>
+</html>
